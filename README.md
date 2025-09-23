@@ -1,6 +1,6 @@
 # Toronto Condo Rental Market Analysis
 
-## 📌 Project Overview
+## Project Overview
 This project was developed as part of my Research Assistantship focusing on **Toronto’s rental control policy** and its impacts on the housing market. The goal is to build a **comprehensive dataset** from publicly available rental listings and apply **data analysis + visualization** techniques to evaluate rental affordability, pricing dynamics, and neighborhood-level variations.
 
 The data collected comes directly from **online rental platforms** and is enriched with demographic, housing, and pricing statistics. This repository contains both the **scraping pipeline** and **sample outputs** for transparency and reproducibility.
